@@ -58,11 +58,6 @@ represent significant return activity.  These patterns suggest operational issue
 product damage, stock discrepancies, or disposal-related losses, highlighting areas that may 
 require process improvement or quality control review. 
 
-# Executive Summary
-
-### Overview of Findings
-
-Explain the overarching findings, trends, and themes in 2-3 sentences here. This section should address the question: "If a stakeholder were to take away 3 main insights from your project, what are the most important things they should know?" You can put yourself in the shoes of a specific stakeholder - for example, a marketing manager or finance director - to think creatively about this section.
 
 
 Monthly & Seasonal Patterns in Product Sales: 
