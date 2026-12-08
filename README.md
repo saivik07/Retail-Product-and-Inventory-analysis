@@ -52,9 +52,10 @@ Top Performers (2010 and 2011):
 
 
 
-Products with High return rates:
+Products with High returns:
 
-<img width="770" height="393" alt="Screenshot 2025-11-22 195936" src="https://github.com/user-attachments/assets/5acd344d-b7ff-4be7-8ce0-9f2ee5f773ce" />
+<img width="1162" height="672" alt="image" src="https://github.com/user-attachments/assets/103dae7a-6018-4afe-b4bb-c366d5a6e3d4" />
+
 
 
  This chart presents the products and categories with the highest return quantities in 2011, 
