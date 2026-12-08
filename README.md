@@ -38,7 +38,8 @@ revenue generation.
 Sales Metrics Breakdown: Top 10 SKUs 
 
 
-<img width="793" height="400" alt="Screenshot 2025-11-21 201227" src="https://github.com/user-attachments/assets/2f47b047-1152-4fda-8ac0-985b06f7a659" />
+<img width="792" height="343" alt="image" src="https://github.com/user-attachments/assets/603163a1-b017-4ac5-a2d2-0871278d9e8f" />
+
 
 
 This table highlights how strategic pricing (ASP) can drive revenue independently of quantity 
