@@ -24,12 +24,13 @@ Data Representations:
 
 Visualizing Sales Efficiency Across Top SKUs
 
-<img width="1001" height="471" alt="Screenshot 2025-11-21 200643" src="https://github.com/user-attachments/assets/e1c5a182-d606-40d7-bc0d-0ecf701f6f29" />
+<img width="1393" height="558" alt="image" src="https://github.com/user-attachments/assets/4e385e70-d115-469c-8ef2-fb1dc9035361" />
 
 
-This visualization compares Quantity Sold, Revenue, and Average Order Value (AOV) across 
+
+This visualization compares Quantity Sold, Revenue, and Average Selling Price (ASP) across 
 the top 10 SKUs. While most products rely on volume to drive revenue, DOTCOM POSTAGE 
-stands out with an AOV of £291.72—demonstrating pricing efficiency despite low sales 
+stands out with an ASP of £291.72—demonstrating pricing efficiency despite low sales 
 volume. This dual-axis chart highlights how strategic pricing can outperform raw quantity in 
 revenue generation.
 
@@ -40,8 +41,8 @@ Sales Metrics Breakdown: Top 10 SKUs
 <img width="793" height="400" alt="Screenshot 2025-11-21 201227" src="https://github.com/user-attachments/assets/2f47b047-1152-4fda-8ac0-985b06f7a659" />
 
 
-This table highlights how strategic pricing (AOV) can drive revenue independently of quantity 
-sold. DOTCOM POSTAGE leads with an AOV of £291.72. 
+This table highlights how strategic pricing (ASP) can drive revenue independently of quantity 
+sold. DOTCOM POSTAGE leads with an ASP of £291.72. 
 
 
 Top Performers (2010 and 2011):
