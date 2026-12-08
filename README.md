@@ -87,23 +87,21 @@ year-end and consistent alignment between volume and revenue trends.
 
 
 
-Profit Contribution by Stock Code:
+Revenue Contribution by Stock Code:
 
-<img width="1013" height="453" alt="Screenshot 2025-11-21 215211" src="https://github.com/user-attachments/assets/69544fdf-7af9-433a-afa0-f0c54f6a67a3" />
+<img width="1068" height="612" alt="image" src="https://github.com/user-attachments/assets/f0a8c419-a125-4c8c-b266-b1fdc629395e" />
 
 
-This table highlights the stock codes that generated the highest estimated profit. Among all 
-products, Stock Code 85123A shows the highest total estimated profit, indicating it is one of 
-the most valuable contributors to overall profitability. The table helps identify which 
-products consistently deliver strong margins and can guide decisions on inventory focus, 
-pricing, or promotional strategies.
+
+
+This table highlights the stock codes that generated the highest revenue during the analysis period. Among all products, Stock Code DOT recorded the highest total revenue, making it the leading contributor to overall sales. The table helps identify which products contribute the most to revenue generation and can support decisions related to inventory planning, product prioritization, and sales strategies.
 
 
 
 Recommendations:
 
 Based on the analysis of product performance, return patterns, seasonal demand, and 
-profit-generating stock codes, the following recommendations are proposed to improve 
+revenue contribution by stock code, the following recommendations are proposed to improve 
 inventory management, sales strategy, and operational efficiency: 
 
 * The highest-selling items (e.g., T-Light Holders, Retrospot Cake Cases, Jumbo Bags) 
@@ -124,10 +122,7 @@ marketing campaigns, and workforce allocation should be scheduled in advance.
 Implementing holiday bundles and optimizing stock levels can prevent December 
 shortages.**
   
-* Stock codes such as DOT, which generate the highest profit, should receive focused 
-attention in procurement and promotions. Expanding similar product lines and 
-applying dynamic pricing strategies can further increase profitability while reducing 
-reliance on low-margin items.**
+* Stock Code DOT is a major revenue driver and should be prioritized in inventory management and promotional campaigns. Identifying and expanding similar high-revenue products can help strengthen overall sales performance and support business growth.**
   
 * Better forecasting models, return reason tracking, and warehouse accuracy checks 
 can enhance overall efficiency. This ensures that the business responds quickly to 
