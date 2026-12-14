@@ -70,20 +70,16 @@ require process improvement or quality control review.
 
 Monthly & Seasonal Patterns in Product Sales: 
 
-<img width="1049" height="529" alt="Screenshot 2025-11-21 213455" src="https://github.com/user-attachments/assets/8236a00e-6fbd-4e32-a78a-4b4d8d26e4c2" />
+<img width="1495" height="730" alt="image" src="https://github.com/user-attachments/assets/9687c053-f9ea-43ce-8c6b-609b73d25e6d" />
 
 
 
-<img width="1125" height="629" alt="Screenshot 2025-11-21 214102" src="https://github.com/user-attachments/assets/af536238-2f99-48b2-a0c0-059a0e7ad24c" />
+
+<img width="1190" height="486" alt="image" src="https://github.com/user-attachments/assets/360af78c-fa88-47d8-a495-360320e62ac3" />
 
 
-This chart illustrates monthly sales volume and revenue trends from 2010 to 2011, revealing 
-clear seasonal patterns and year-over-year growth. Both sales and revenue show a sharp 
-rise beginning in late 2010, followed by steady monthly increases throughout 2011. A 
-significant peak occurs in November 2011, driven by strong pre-holiday demand, while 
-December shows a sharp decline as post-holiday returns and reduced purchasing activity 
-take effect. Overall, the visualization highlights strong seasonality, with sales building toward 
-year-end and consistent alignment between volume and revenue trends. 
+
+The chart compares monthly sales volume and total revenue across 2010 and 2011, highlighting overall growth trends throughout 2011. Sales volume and revenue move closely together, indicating a strong relationship between units sold and revenue generation. Performance strengthened significantly from September to November 2011, with November recording the highest sales volume (740,286 units) and revenue (£1.46M). Following this peak, both metrics declined sharply in December 2011, making it the lowest-performing month of the year. Overall, the visualization suggests increased demand during the final quarter of 2011 and demonstrates how changes in sales volume directly influenced revenue performance.
 
 
 
